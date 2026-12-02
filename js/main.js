@@ -33,7 +33,7 @@
   });
 
   // Reveal on scroll
-  var items = document.querySelectorAll('.card, .court, .chamber, .about-photo, .about-text, .contact-info, .map-wrap');
+  var items = document.querySelectorAll('.card, .court, .chamber, .about-photo, .about-text, .contact-info, .map-wrap, .why-item, .steps li, .post-card, .service');
   if ('IntersectionObserver' in window) {
     items.forEach(function (el) { el.classList.add('reveal'); });
     var io = new IntersectionObserver(function (entries) {
