@@ -107,7 +107,7 @@ function footer(r) {
       </div>
       <div>
         <h4>Chambers</h4>
-        <p>C-328, Block-G<br>High Court, Lucknow<br><br>HR Legal – Office Chamber<br>Lucknow</p>
+        <p>C-328, Block-G<br>High Court, Lucknow<br><br>HR Legal Associates<br>Opp. Shia P.G. College<br>Sitapur Road, Lucknow</p>
       </div>
       <div>
         <h4>Contact</h4>
@@ -196,7 +196,7 @@ function home() {
   const r = '';
   const homeFaqs = [
     ['In which courts does Adv. Irfan Ahmad Khan practise?', 'The practice appears before the Hon’ble High Court of Judicature at Allahabad, Lucknow Bench, the District and Sessions Courts, Family Courts, Revenue Courts, U.P. RERA and environmental authorities.'],
-    ['How do I book a consultation?', 'Call or WhatsApp on any of the numbers listed on this page to fix an appointment at the High Court chamber (C-328, Block-G) or the HR Legal office chamber.'],
+    ['How do I book a consultation?', 'Call or WhatsApp on any of the numbers listed on this page to fix an appointment at the High Court chamber (C-328, Block-G) or the office chamber at HR Legal Associates, opposite Shia P.G. College, Sitapur Road, Lucknow.'],
     ['What documents should I bring to the first meeting?', 'Bring copies of all documents connected to your matter — FIR, notices, court orders, agreements, property papers or revenue records — along with your identity proof. A short written timeline of events is very helpful.'],
     ['Is my consultation confidential?', 'Yes. Communications between an advocate and client are privileged and are kept strictly confidential.'],
   ];
@@ -335,8 +335,9 @@ function home() {
         </div>
         <div class="chamber">
           <span class="chamber-label">Office Chamber</span>
-          <h3>HR Legal</h3>
-          <p>Office Chamber<br>Lucknow, Uttar Pradesh</p>
+          <h3>HR Legal Associates</h3>
+          <p>Opp. Shia P.G. College<br>Sitapur Road, Lucknow, Uttar Pradesh</p>
+          <a class="chamber-map" href="https://www.google.com/maps/search/?api=1&query=Shia+PG+College+Sitapur+Road+Lucknow" target="_blank" rel="noopener">View on map →</a>
         </div>
       </div>
     </div>
